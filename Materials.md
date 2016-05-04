@@ -1,5 +1,7 @@
 #Materials
 
+
+##Bill of Materials
 * Arduino Uno
 * EasyVR Shield
 * BJT
@@ -9,6 +11,8 @@
 * Resistors
 * Diode
 
+
+___
 
 **Arduino UNO** - We used the Arduino UNO for the microcontroller of our project. All of our code is written on the Arduino IDE.
 
