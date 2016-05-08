@@ -1,3 +1,5 @@
+![](http://i.imgur.com/pfHdovY.jpg)
+
 Welcome to the SuperHome wiki!
 
 SuperHome is a technology that allows people to use voice commands to control lights and a fan. This project is by Mary Floren, Stephanie Wade, and Ben Jackson. 
