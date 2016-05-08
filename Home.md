@@ -11,16 +11,11 @@ The idea came to us because we wanted a way to have our project directly apply t
 
 
 include:
-* money spent
-* time spent
 * timeline?
 * issues/limitations (EasyVR Commander only works on windows, stuff like that)
 * ideas for further projects (if we could add to this...)
 * introduce ourselves (as if it's really a wiki on a website)
 * maybe let's have a "company" title and catchphrase... something to make it stand out
-
-included: 
-
 
 
 
