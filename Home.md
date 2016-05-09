@@ -11,5 +11,4 @@ The idea for SuperHome came to us because we wanted a way to have our project di
 
 
 
-[The video demo of this project can be found here.](https://youtu.be/mfbW9vA2VRc)
 
