@@ -11,18 +11,5 @@ The idea for SuperHome came to us because we wanted a way to have our project di
 
 
 
-
-
-
-include:
-* timeline?
-* issues/limitations (EasyVR Commander only works on windows, stuff like that)
-* ideas for further projects (if we could add to this...)
-* introduce ourselves (as if it's really a wiki on a website)
-* maybe let's have a "company" title and catchphrase... something to make it stand out
-
-
-
-should we include?
-* table of contents of this wiki
+[The video demo of this project can be found here.](https://youtu.be/mfbW9vA2VRc)
 
