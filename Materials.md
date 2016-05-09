@@ -24,13 +24,13 @@ ___
 **BJT** - The motor draws too much current to be controlled by the Arduino alone, therefore a Bipolar Junction Transistor is used as a switch that allows an external power source to supply the necessary power to the motor.
 
 
-**RGB LEDs** - Red, Green, and Blue LEDs light up in response to commands.
+**RGB LED** - Red, Green, and Blue LEDs light up in response to commands.
 
 
-**Motor** - A motor is included in the circuit and turns on when the temperature rises above a threshold, simulating a fan that turns on when the room gets hot. 
+**Motor** - A motor is included in the circuit and turns on and off according to commands.
 
 
-**DHT 22 Digital Temperature and Humidity Sensor** - This sensor is used to track the temperature of the room which will be used to trigger the motor to turn on if the temperature gets hot.
+
 
 
 
