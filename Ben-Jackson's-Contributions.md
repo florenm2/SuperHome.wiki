@@ -10,11 +10,11 @@ In the following block these are the Pins that I have set for my PWM Pins and LE
     #define REDPIN 6
     #define GREENPIN 5
     #define BLUEPIN 3
-    
+     
     int RedVal = 0; 
     int GreenVal = 0;
     int BlueVal = 0;
-    
+     
     void setup()
     {
      pinMode(REDPIN, OUTPUT);
@@ -25,6 +25,7 @@ In the following block these are the Pins that I have set for my PWM Pins and LE
 
 
 In the block below, this code runs when the user requests "Lights ON".
+
 
         analogWrite(REDPIN, 255);
         analogWrite(GREENPIN, 255);
@@ -40,6 +41,8 @@ This Block shows what happens when the user requests "Lights OFF".
 
 
 case G1_RED_ON:
+
+
         analogWrite(REDPIN, 255);
         analogWrite(GREENPIN, 0);
         analogWrite(BLUEPIN,0);
