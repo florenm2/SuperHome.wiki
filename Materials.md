@@ -30,7 +30,7 @@ ___
 **Motor** - A motor is included in the circuit and turns on and off according to commands.
 
 
-
+**Piezo speaker** - This plays the melody when the user says "Set the mood."
 
 
 
