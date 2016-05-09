@@ -9,7 +9,7 @@ We were fortunate enough to be able to build off of logic used in individual pro
 * _Implementing the circuit:_ 1.5 hours
 
 
-**Total time spent: 10.5 hours**
+**Total time spent: 12.5 hours**
 
 
 ##Money Spent
