@@ -5,7 +5,7 @@ We were fortunate enough to be able to build off of logic used in individual pro
 * _Familiarizing ourselves with EasyVR Shield and code logic:_ 2 hours
 * _Developing our code:_ 4 hours
 * _Adding Marvin Gaye song:_ 1 hour
-* _Troubleshooting: _ 2 hours
+* _Troubleshooting:_ 2 hours
 * _Implementing the circuit:_ 1.5 hours
 
 
