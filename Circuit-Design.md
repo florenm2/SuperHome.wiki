@@ -1,1 +1,4 @@
-circuit design
+# Circuit Diagram
+![](http://i.imgur.com/cCKpCCn.png)
+
+In our circuit, pins 3, 5, 6, 8, and 9 of the Arduino are used as output pins. Pins 3, 5, and 6 are digital output pins that have pulse width modulation capabilities, which is how the brightness of the light can be controlled. Pin 3 operates the green part of the LED, 5 controls the blue, and 6 controls the red. Pin 9 controls operation of the piezo speaker. Pin 8 controls the motor. The Arduino only outputs 20mA of current, which is not enough to turn on the motor, so a BJT is used as a switch to increase the amount of current that reaches the motor. 
