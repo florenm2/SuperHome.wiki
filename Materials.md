@@ -8,7 +8,7 @@
 * RGB LEDs
 * Motor
 * DHT 22 Digital Temperature and Humidity Sensor
-* Resistors
+* Resistors (170 Ohm)
 * Diode
 
 
@@ -30,12 +30,6 @@ ___
 
 
 **DHT 22 Digital Temperature and Humidity Sensor** - This sensor is used to track the temperature of the room which will be used to trigger the motor to turn on if the temperature gets hot.
-
-
-**Resistors**
-
-
-**Diode**
 
 
 
