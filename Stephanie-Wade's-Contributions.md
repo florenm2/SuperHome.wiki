@@ -8,4 +8,8 @@ The EasyVR Commander software is used to create voice commands. The commands I c
 The type of commands I created are group commands, which are user-defined speaker dependent commands. When EasyVR Commander connects to the module, it reads back all the user-defined commands and groups, which are stored into the EasyVR module non-volatile memory. 
 
 ## Music
-We wanted to add a fun part to our project, so we decided to have the piezo speaker play 
+We wanted to add a fun part to our project, so we decided to have the piezo speaker play Marvin Gaye's "Let's Get It On" when the command "set the mood" is spoken. I was in charge of making this melody play, which took a bit of research and musical knowledge. The code is show below:
+
+![](http://i.imgur.com/DFACFS0.png)
+
+First, an array of notes is created, called "melody". I had to determine which notes should be played. Another array called "noteDurations" contains integers that represent the duration of each note. The for loop plays through each note sequentially and for the time specified.
