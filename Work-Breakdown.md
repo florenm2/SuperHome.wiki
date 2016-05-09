@@ -18,7 +18,7 @@ We were fortunate enough to be able to build off of logic used in individual pro
 * _EasyVR Shield:_ 50 dollars
 * _Arduino UNO:_ 25 dollars 
 
-**Total time spent: about 82 dollars**
+**Total money spent: about 82 dollars**
 
 
 
