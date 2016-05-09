@@ -7,3 +7,4 @@
 * [Ben Jackson's Contributions](https://github.com/florenm2/SuperHome/wiki/Ben-Jackson's-Contributions)
 * [Stephanie Wade's Contributions](https://github.com/florenm2/SuperHome/wiki/Stephanie-Wade's-Contributions)
 * [Work Breakdown](https://github.com/florenm2/SuperHome/wiki/Work-Breakdown)
+* [References](https://github.com/florenm2/SuperHome/wiki/References)
