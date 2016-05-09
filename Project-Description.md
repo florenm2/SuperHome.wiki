@@ -7,14 +7,5 @@ For our group project we created SuperHome, a prototype of a home automation sys
 The EasyVR Shield is integrated with the Arduino Uno and programmed to control multiple devices using voice commands. The system is powered by the Arduino and the devices to be controlled are integrated in a circuit with the Arduino and EasyVR Shield.  
 
 We worked together on each part of the project, however different sections were lead by different members of the group. Stephanie Wade was in charge of the EasyVR Shield functionality. She ensured that the EasyVR Shield picks up the correct command and each given command completes the correct instruction. Ben Jackson created the circuitry for the system and wrote the code that controlled the brightness of the light. Mary Floren installed the motor with the capabilities of powering on and off when commanded and helped with coding the other functionalities of the system. She was also the main person in charge of creating a readable and thorough wiki page that includes details, timeline information, and a video of the final project. 
-***
-### Materials:
-* Arduino Uno 
-* EasyVR shield and module    
-* Breadboard, wires, resistors  
-* Continuous motor  
-* RGB LED
-* Piezo speaker
-* BJT
 
 
