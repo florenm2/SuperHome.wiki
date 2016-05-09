@@ -22,11 +22,5 @@ We were fortunate enough to be able to build off of logic used in individual pro
 
 
 
-##Group Roles
-* _Stephanie Wade:_ Implementing the EasyVR Shield code and logic
-* _Ben Jackson:_ Implementing the circuitry of the Arduino, motor, and LEDs
-* _Mary Floren:_ Implementing the code and logic of the commands
-
-
 
 
