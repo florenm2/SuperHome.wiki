@@ -1,8 +1,8 @@
 #Mary Floren's Contributions
 
-I worked on the functionality of the commands.
+I wrote the functionality of the commands.
 
-When a command is given, it is interpreted and if it is recognized, the specific command is stored as an int to be used in a switch statement. This includes the following:
+When a command is given, it is interpreted and if it is recognized, the an identifier of the command is stores as an int to be used in a switch statement. This includes the following:
  
      enum Group1 
      {
