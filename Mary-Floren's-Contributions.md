@@ -46,7 +46,6 @@ _Note: the notes of the melody were transcribed by Stephanie Wade._
 
 
 `    switch (group)`
-
     `{`
 
     `case GROUP_1:`
