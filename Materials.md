@@ -4,12 +4,13 @@
 ##Bill of Materials
 * Arduino Uno
 * EasyVR Shield
-* BJT
-* RGB LEDs
+* RGB LED
 * Motor
-* DHT 22 Digital Temperature and Humidity Sensor
 * Resistors (170 Ohm)
+* Wires
 * Diode
+* BJT
+* Piezo speaker
 
 
 ___
