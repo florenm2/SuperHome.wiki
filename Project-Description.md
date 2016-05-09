@@ -15,5 +15,6 @@ We worked together on each part of the project, however different sections were 
 * Continuous motor  
 * RGB LED
 * Piezo speaker
+* BJT
 
 
